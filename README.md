@@ -1,6 +1,6 @@
 # E-ink
 
-E-ink is simple theme e-ink rgb inspired theme for omarchy
+E-ink is simple theme e-ink rgb inspired for omarchy
 
 ## Preview
 
