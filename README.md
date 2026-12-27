@@ -13,3 +13,7 @@ E-ink is a simple theme e-ink rgb inspired for omarchy
 ```bash
 omarchy theme install https://github.com/berrimi/omarchy-e-ink-theme
 ```
+
+---
+
+Licensed under the [MIT License](LICENSE).
